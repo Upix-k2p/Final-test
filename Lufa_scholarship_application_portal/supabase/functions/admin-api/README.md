@@ -1,0 +1,1 @@
+This Edge Function has been removed. The project now uses Node serverless functions under `api/` to handle admin functionality and submissions. See `api/admin-api.js` and `api/submit.js` for the server-side logic.

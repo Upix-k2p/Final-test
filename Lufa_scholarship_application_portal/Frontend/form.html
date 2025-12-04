@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lufa District Tertiary School Fee Subsidy Application Form - 2026</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+   <!-- Loader stylesheet -->
+    <link rel="stylesheet" href="loader.css">
+  <style>
+    body {
+      background: url('MT.Micheal.jpg') no-repeat center center fixed;
+      background-size: cover;
+      background-color: #f9f9fc;
+      min-height: 100vh;
+    }
+
+    .form-section {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(3px) brightness(1.05);
+      -webkit-backdrop-filter: blur(3px) brightness(1.05);
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+      margin-bottom: 30px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .photo-upload {
+      width: 150px;
+      height: 150px;
+      border: 2px dashed #ccc;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #fdfdfd;
+      cursor: pointer;
+      overflow: hidden;
+      position: relative;
+    }
+    /* small spinner for uploads */
+    .spinner-inline{
+      display:inline-block;
+      width:1rem;height:1rem;border:2px solid rgba(0,0,0,0.1);border-top-color:#0d6efd;border-radius:50%;animation:spin .8s linear infinite;margin-left:.5rem;vertical-align:middle;
+    }
+    @keyframes spin{to{transform:rotate(360deg)}}
+
+    .invalid-field{outline:2px solid #dc3545aa}
+
+    .photo-upload img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .section-title {
+      background: linear-gradient(to right, #28a745, #ffc107, #dc3545);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    /* Make form fields pop out more */
+    .form-control, .form-select {
+      background: rgba(255,255,255,0.98);
+      border: 1.5px solid #28a74533;
+      box-shadow: 0 1px 6px rgba(40,167,69,0.08);
+      font-size: 1.05rem;
+    }
+
+    .form-label {
+      font-weight: 500;
+      color: #1b3a2b;
+    }
+
+    .btn-success {
+      box-shadow: 0 2px 8px rgba(40,167,69,0.15);
+    }
+
+    /* Overlay for extra fade if needed */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(255,255,255,0.45);
+      z-index: 1;
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== PAGE LOADER ===== -->
+<div id="page-loader">
+    <div class="loader-ring"></div>
+</div>
+
+
+<!-- Navigation Buttons -->
+<div class="d-flex justify-content-between align-items-center my-3" style="margin: 20px;">
+  <a href="index.html" class="btn btn-outline-primary btn-sm fw-bold">Home</a>
+  <a href="admin-login.html" class="btn btn-outline-danger btn-sm fw-bold">Admin login</a>
+</div>
+
+<div class="container my-5">
+
+  <h2 class="text-center mb-4 text-success fw-bold">
+    Lufa District Tertiary School Fee Subsidy Application Form - 2026
+  </h2>
+
+  <form id="lufaForm" enctype="multipart/form-data">
+
+    <!-- SECTION 1 -->
+    <div class="form-section">
+      <h5 class="section-title">Section 1: Personal Details</h5>
+      <div class="row g-3">
+
+        <div class="col-md-6">
+          <label class="form-label">First Name</label>
+          <input type="text" class="form-control" name="first_name" required>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Surname</label>
+          <input type="text" class="form-control" name="surname" required>
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Date of Birth</label>
+          <input type="date" class="form-control" name="dob" required>
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Place of Birth</label>
+          <input type="text" class="form-control" name="pob">
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Mobile Number</label>
+          <input type="text" class="form-control" name="mobile">
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">LLG</label>
+          <select class="form-select" name="llg" required>
+            <option value="">-- Select LLG --</option>
+            <option value="Yagaria">Yagaria</option>
+            <option value="Mt Micheal">Mt Micheal</option>
+            <option value="Unavi">Unavi</option>
+          </select>
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Ward</label>
+          <input type="text" class="form-control" name="ward">
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Village</label>
+          <input type="text" class="form-control" name="village">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Current Residence</label>
+          <input type="text" class="form-control" name="current_residence">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Postal Address</label>
+          <input type="text" class="form-control" name="address">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" name="email">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Category</label>
+          <select class="form-select" name="Institution" required>
+            <option value="University">University</option>
+            <option value="College">College</option>
+            <option value="TVET">Technical & Vocational Education</option>
+            <option value="Others">Others (Includes Students_Studying_Abroad)</option>
+          </select>
+        </div>
+
+        <!-- ID PHOTO -->
+        <div class="col-md-3 text-center">
+          <label class="form-label fw-bold">Upload ID Photo</label>
+          <div class="photo-upload" id="photoBox">
+            <!-- file input now has an id and no inline onchange so handlers attach reliably -->
+                 <input id="idPhotoInput" type="file" name="id_photo" accept="image/*"
+                   class="form-control"
+                   style="position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;">
+            <!-- hidden field that will hold the uploaded file's public URL -->
+            <input type="hidden" id="idPhotoUrl" name="id_photo_url" value="">
+            <span class="text-muted" id="photoHelper">Click to upload</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SECTION 2 -->
+    <div class="form-section">
+      <h5 class="section-title">Section 2: School / Institution Attended</h5>
+      <div class="row g-3">
+
+        <div class="col-md-6">
+          <label class="form-label">Name of School Attended</label>
+          <input type="text" class="form-control" name="school_name" required>
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">Year of Completion</label>
+          <input type="text" class="form-control" name="year_completion">
+        </div>
+
+        <div class="col-md-3">
+          <label class="form-label">Attainment</label>
+          <input type="text" class="form-control" name="attainment">
+        </div>
+
+        <div class="col-md-12">
+          <label class="form-label">Attach Certificates (PDF)</label>
+          <input type="file" class="form-control" name="certificates[]" accept=".pdf" multiple>
+        </div>
+
+        <div class="col-md-12">
+          <label class="form-label">Attach Acceptance Letter or Transcript (PDF)</label>
+          <input type="file" class="form-control" name="acceptance_letter" accept=".pdf">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Name of Accepted Institution</label>
+          <input type="text" class="form-control" name="accepted_institution">
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label">Program</label>
+          <input type="text" class="form-control" name="program">
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Length of Program (Years)</label>
+          <input type="number" class="form-control" name="program_length">
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Year of Study</label>
+          <input type="number" class="form-control" name="year_study">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SECTION 3 -->
+    <div class="form-section">
+      <h5 class="section-title">Section 3: Referees</h5>
+      <div class="row g-3">
+
+        <div class="col-md-6">
+          <h6>Referee 1: Ward Councilor</h6>
+          <input type="text" class="form-control mb-2" name="ref1_name" placeholder="Name">
+          <input type="text" class="form-control mb-2" name="ref1_address" placeholder="Address">
+          <input type="text" class="form-control mb-2" name="ref1_mobile" placeholder="Mobile">
+          <input type="email" class="form-control" name="ref1_email" placeholder="Email Address">
+        </div>
+
+        <div class="col-md-6">
+          <h6>Referee 2: Pastor</h6>
+          <input type="text" class="form-control mb-2" name="ref2_name" placeholder="Name">
+          <input type="text" class="form-control mb-2" name="ref2_address" placeholder="Address">
+          <input type="text" class="form-control mb-2" name="ref2_mobile" placeholder="Mobile">
+          <input type="email" class="form-control" name="ref2_email" placeholder="Email Address">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SECTION 4 -->
+    <div class="form-section">
+      <h5 class="section-title">Section 4: Bank Details</h5>
+      <div class="row g-3">
+
+        <div class="col-md-4">
+          <label class="form-label">Name of Bank</label>
+          <input type="text" class="form-control" name="bank_name" required>
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Account Name</label>
+          <input type="text" class="form-control" name="account_name" required>
+        </div>
+
+        <div class="col-md-4">
+          <label class="form-label">Account Number</label>
+          <input type="text" class="form-control" name="account_number"
+                 required pattern="\d{6,20}" title="Enter a valid account number">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SECTION 5 -->
+    <div class="form-section">
+      <h5 class="section-title">Section 5: Checklist</h5>
+
+      <div class="form-check mb-2">
+        <input class="form-check-input" type="checkbox" required>
+        <label class="form-check-label">Copy of School Certificates</label>
+      </div>
+
+      <div class="form-check mb-2">
+        <input class="form-check-input" type="checkbox" required>
+        <label class="form-check-label">Proof of Completion / Acceptance Letter / Transcript</label>
+      </div>
+
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" required>
+        <label class="form-check-label">Birth Certificate or NID</label>
+      </div>
+
+      <label class="form-label">Attach Proof of Non-Refundable Processing Fee (Photo)</label>
+      <input type="file" class="form-control" name="processing_fee_proof" accept="image/*" required>
+
+    </div>
+
+    <div class="text-center"> 
+      <button type="submit" class="btn btn-success btn-lg px-5">Submit Application</button>
+    </div>
+
+  </form>
+</div>
+<!-- Loader Script -->
+<script src="js/loader.js"></script>
+
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Use module-based frontend logic (single source of truth: js/apply.js) -->
+<script type="module" src="js/apply.js"></script>
+
+</body>
+</html>
